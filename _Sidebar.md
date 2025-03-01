@@ -1,4 +1,4 @@
-## **Sidebar Navigation**
+## **Navigation**
 
 The sidebar serves as the central navigation hub within the Night-Shift platform, ensuring quick access to key functionalities:
 - **Home:** Redirects to the main dashboard
