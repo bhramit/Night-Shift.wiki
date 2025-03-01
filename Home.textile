@@ -70,7 +70,3 @@ Welcome to the **Night Shift** GitHub Wiki! This document serves as the main ent
 - Report issues and suggest enhancements
 - Follow coding guidelines and maintain documentation standards
 
----
-## _Footer_
-© [Project Name] - All Rights Reserved. Maintained by the [Development Team].
-
