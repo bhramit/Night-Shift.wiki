@@ -1,6 +1,6 @@
-# Home Page Overview
+Home Page Overview
 
-Welcome to the **[Project Name]** GitHub Wiki! This document serves as the main entry point to understanding our system, covering different user roles and their corresponding dashboards.
+Welcome to the **Night-Shift** GitHub Wiki! This document serves as the main entry point to understanding our system, covering different user roles and their corresponding dashboards.
 
 ## User Roles & Home Pages
 
