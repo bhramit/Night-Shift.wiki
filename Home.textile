@@ -1,0 +1,40 @@
+# Home Page Overview
+
+Welcome to the **[Project Name]** GitHub Wiki! This document serves as the main entry point to understanding our system, covering different user roles and their corresponding dashboards.
+
+## User Roles & Home Pages
+
+### 1. Job Seeker Home
+- **Dashboard** with personalized job recommendations
+- **Job Listings** and filters for easy job search
+- **Application Tracker** to monitor job applications
+- **Resume Upload & Profile Optimization** features
+- **Career Guidance & Resources**
+
+### 2. Employer Home
+- **Job Posting Management**: Create, edit, and track job listings
+- **Candidate Screening**: View and shortlist applicants
+- **Interview Scheduling**: Integrated calendar and messaging system
+- **Employer Branding**: Company profile setup and engagement tools
+
+### 3. Admin Home (Super Admin Panel)
+- **User Management**: Approve, suspend, or remove users
+- **System Monitoring**: Track platform health and security logs
+- **Content Moderation**: Manage reviews, posts, and flagged content
+- **Analytics Dashboard**: Insights on user engagement and platform growth
+- **Feature Control**: Enable or disable specific platform functionalities
+
+### 4. Social Media Interface
+- **Job Feed**: Live stream of job postings and updates
+- **User Engagement**: Likes, comments, shares, and bookmarks
+- **Networking Tools**: Connect with recruiters and other job seekers
+- **Trending Jobs & Insights**: Popular job roles and industry trends
+
+## How to Contribute
+- Fork the repository and make a pull request for any updates
+- Report issues and suggest enhancements
+- Follow coding guidelines and maintain documentation standards
+
+---
+This Wiki will evolve as the project progresses. Stay tuned for more updates!
+
