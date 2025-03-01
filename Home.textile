@@ -1,6 +1,6 @@
-Home Page Overview
+# Home Page Overview
 
-Welcome to the **Night-Shift** GitHub Wiki! This document serves as the main entry point to understanding our system, covering different user roles and their corresponding dashboards.
+Welcome to the **Night Shift** GitHub Wiki! This document serves as the main entry point to understanding our system, covering different user roles and their corresponding dashboards.
 
 ## User Roles & Home Pages
 
@@ -30,11 +30,47 @@ Welcome to the **Night-Shift** GitHub Wiki! This document serves as the main ent
 - **Networking Tools**: Connect with recruiters and other job seekers
 - **Trending Jobs & Insights**: Popular job roles and industry trends
 
+## Additional Wiki Pages
+
+### Job Seeker Guide
+- How to create a profile
+- Searching for jobs
+- Applying & tracking applications
+- Resume upload & career tips
+
+### Employer Guide
+- How to post job listings
+- Managing candidates
+- Interview scheduling
+- Best practices for employer branding
+
+### Admin Panel Guide
+- User management (approving/suspending accounts)
+- Content moderation (handling flagged posts)
+- System monitoring & analytics
+
+### Social Media Interface
+- How job feeds work
+- Engagement features (likes, shares, comments)
+- Networking & community interactions
+
+### Technical Documentation
+- Architecture Overview
+- API Documentation
+- Database Schema
+- Deployment Guide
+
+### Contributor’s Guide
+- Setting up the project locally
+- Code structure & standards
+- Submitting pull requests
+
 ## How to Contribute
 - Fork the repository and make a pull request for any updates
 - Report issues and suggest enhancements
 - Follow coding guidelines and maintain documentation standards
 
 ---
-This Wiki will evolve as the project progresses. Stay tuned for more updates!
+## _Footer_
+© [Project Name] - All Rights Reserved. Maintained by the [Development Team].
 
