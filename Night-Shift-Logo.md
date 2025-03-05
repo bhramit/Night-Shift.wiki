@@ -1,3 +1,5 @@
+Prompt : A refined and subtle logo for 'Night Shift' with a smooth integration into the background. The typography, font, and word art remain unchanged. The background colors, including the gradient from deep black to dark red, are preserved. The light red lines are vertically aligned and now smoothly blended into the background for a seamless and natural effect, enhancing depth without disrupting the clean aesthetic.
+
 ![Refined Night Shift logo](https://github.com/user-attachments/assets/f1f38b4b-f24e-4929-8f61-1986f668152c)
 ![Untitled (3)](https://github.com/user-attachments/assets/0fd22cc0-1c9c-4662-b175-91337e531f5a)
 ![Untitled (2)](https://github.com/user-attachments/assets/33cbc824-8a5a-4ccd-bac9-4b79a1c121c7)
